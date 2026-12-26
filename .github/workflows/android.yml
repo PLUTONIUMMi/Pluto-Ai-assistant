@@ -28,8 +28,7 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
 
       - name: Grant Gradle Permissions
-        run: chmod +x ./gradlew
-
+        run: chmod +x gradlew
       - name: Build Pluto APK
         run: ./gradlew assembleDebug
 
